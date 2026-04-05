@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLNP OFFICE DOO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {margin:0;font-family:'Inter',sans-serif;background:#f4f7f6;color:#222;}
+
+nav {
+position:fixed;width:100%;background:rgba(0,50,30,0.85);
+padding:15px;text-align:center;z-index:1000;
+}
+nav a {color:#fff;margin:0 15px;text-decoration:none;}
+
+header {
+height:100vh;
+background:linear-gradient(rgba(0,80,40,0.8),rgba(0,80,40,0.9)),
+url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2070') center/cover;
+color:white;display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;
+}
+header h1 {font-size:48px;}
+header p {max-width:700px;}
+
+section {padding:80px 20px;max-width:1100px;margin:auto;}
+h2 {text-align:center;margin-bottom:40px;}
+
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+
+.card {
+background:white;padding:25px;border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+.card img {width:100%;border-radius:10px;margin-bottom:15px;}
+
+.divider {
+  width:100vw;
+  margin-left:calc(-50vw + 50%);
+  overflow:hidden;
+  line-height:0;
+}
+.divider svg {
+  display:block;
+  width:100%;
+  height:100px;
+}
+
+.advantages .card {
+background:linear-gradient(135deg,#0f5132,#198754);
+color:white;
+}
+
+.process div {
+background:white;margin:15px 0;padding:20px;
+border-left:5px solid #198754;border-radius:10px;
+}
+
+.cta {
+background:linear-gradient(135deg,#198754,#0f5132);
+color:white;text-align:center;padding:80px 20px;
+}
+.cta button {
+margin-top:20px;padding:15px 30px;
+background:white;color:#198754;border:none;border-radius:10px;font-weight:bold;
+}
+
+form {max-width:500px;margin:auto;}
+input, textarea {width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;}
+button {width:100%;padding:12px;background:#198754;color:white;border:none;border-radius:8px;}
+
+footer {background:#0f5132;color:white;text-align:center;padding:30px;}
+
+.error {color:red;}
+.success {color:lightgreen;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">O nama</a>
+<a href="#services">Usluge</a>
+<a href="#advantages">Prednosti</a>
+<a href="#process">Proces</a>
+<a href="#it">IT podrška</a>
+<a href="#contact">Kontakt</a>
+</nav>
+
+<header>
+<h1>SLNP OFFICE DOO</h1>
+<p>
+SLNP OFFICE DOO je pouzdan partner za kompanije koje žele da unaprede svoje poslovanje kroz profesionalnu administrativnu podršku, efikasno upravljanje projektima i savremena IT rešenja. 
+Naš cilj je da optimizujemo vaše procese, smanjimo operativne troškove i omogućimo vam da se fokusirate na strateški razvoj i rast.
+</p>
+</header>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#f4f7f6" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<section id="about">
+<h2>Ko smo mi</h2>
+<p>
+SLNP OFFICE DOO je moderna kompanija specijalizovana za pružanje administrativnih, konsultantskih i tehničkih usluga za mala, srednja i velika preduzeća. 
+Naš tim čine stručnjaci sa bogatim iskustvom u različitim industrijama, što nam omogućava da razumemo specifične potrebe svakog klijenta.
+</p>
+<p>
+Kroz kombinaciju analitičkog pristupa, inovativnih tehnologija i operativne efikasnosti, pomažemo kompanijama da unaprede svoje poslovanje i postignu dugoročnu stabilnost. 
+Verujemo u transparentnu komunikaciju, odgovornost i kontinuirano unapređenje svih procesa.
+</p>
+</section>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#ffffff" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<section id="services">
+<h2>Naše usluge</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2070">
+<h3>Administracija</h3>
+<p>
+Obezbeđujemo kompletnu administrativnu podršku koja uključuje upravljanje dokumentacijom, organizaciju kancelarijskih aktivnosti i optimizaciju internih procesa. 
+Naš cilj je da rasteretimo vaše zaposlene i omogućimo im da se fokusiraju na ključne zadatke.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=2070">
+<h3>Projekti</h3>
+<p>
+Naš tim pruža profesionalno upravljanje projektima — od početne ideje do finalne realizacije. 
+Vodimo računa o svakom detalju, uključujući planiranje, koordinaciju resursa i praćenje rezultata.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2070">
+<h3>Konsalting</h3>
+<p>
+Pružamo strateško savetovanje zasnovano na analizi vašeg poslovanja. 
+Pomažemo u donošenju odluka koje povećavaju efikasnost, smanjuju troškove i unapređuju tržišnu poziciju.
+</p>
+</div>
+
+</div>
+</section>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#f4f7f6" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<!-- ✅ ADDED BLOCK -->
+<section id="advantages" class="advantages">
+<h2>Naše prednosti</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Pouzdanost i odgovornost</h3>
+<p>Radimo profesionalno i ispunjavamo sve dogovorene obaveze u roku.</p>
+</div>
+
+<div class="card">
+<h3>Individualni pristup</h3>
+<p>Svaki klijent dobija rešenja prilagođena njegovom poslovanju.</p>
+</div>
+
+<div class="card">
+<h3>Efikasnost</h3>
+<p>Optimizujemo procese i smanjujemo troškove.</p>
+</div>
+
+<div class="card">
+<h3>Tehnologija</h3>
+<p>Koristimo savremene alate i digitalna rešenja.</p>
+</div>
+
+<div class="card">
+<h3>Transparentnost</h3>
+<p>Otvorena komunikacija i jasan uvid u rad.</p>
+</div>
+
+<div class="card">
+<h3>Partnerstvo</h3>
+<p>Gradimo dugoročnu saradnju sa klijentima.</p>
+</div>
+
+</div>
+</section>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#ffffff" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<section id="process">
+<h2>Kako radimo</h2>
+<div><strong>Analiza:</strong> Detaljno proučavamo vaše potrebe.</div>
+<div><strong>Planiranje:</strong> Razvijamo strategiju.</div>
+<div><strong>Implementacija:</strong> Sprovodimo rešenja.</div>
+<div><strong>Podrška:</strong> Kontinuirano unapređenje.</div>
+</section>
+
+<section class="cta">
+<h2>Spremni za unapređenje poslovanja?</h2>
+<p>Kontaktirajte nas danas i započnimo saradnju.</p>
+<button onclick="document.getElementById('contact').scrollIntoView()">Pošaljite upit</button>
+</section>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#f4f7f6" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<section id="it">
+<h2>IT podrška</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070">
+<p>Pouzdana infrastruktura i održavanje sistema.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070">
+<p>Implementacija modernih IT rešenja.</p>
+</div>
+
+</div>
+</section>
+
+<div class="divider"><svg viewBox="0 0 1440 120"><path fill="#ffffff" d="M0,64L80,80C160,96,320,128,480,117C640,107,800,53,960,43C1120,32,1280,64,1360,80L1440,96L1440,120L0,120Z"></path></svg></div>
+
+<section id="contact">
+<h2>Kontakt</h2>
+<p>Email: direct@slnpoffice.com</p>
+<p>DžONA KENEDIJA 37, Beograd, Serbia, 11000, PAK 190178</p>
+
+<form id="form">
+<input type="text" id="name" placeholder="Ime">
+<input type="email" id="email" placeholder="Email">
+<input type="tel" id="phone" placeholder="Telefon">
+<textarea id="message" placeholder="Poruka"></textarea>
+<button type="submit">Pošalji</button>
+<p id="response"></p>
+</form>
+</section>
+
+<footer>
+<p>© 2026 SLNP OFFICE DOO</p>
+</footer>
+
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+e.preventDefault();
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let phone=document.getElementById("phone").value;
+let r=document.getElementById("response");
+
+if(name===""||(email===""&&phone==="")){
+r.innerHTML="Popunite podatke"; r.className="error";
+}else{
+r.innerHTML="Poruka poslata!"; r.className="success";
+}
+});
+</script>
+
+</body>
+</html>
